@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Viceroy Chaos Grid - Live Command</title>
+    <!-- Modern techy fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="dashboard">
+        <!-- HEADER -->
+        <header class="header">
+            <div class="logo">
+                <span class="pulse-dot"></span> SAN VICEROY // CHAOS GRID COMMAND
+            </div>
+            <div class="event-title text-danger">ACTIVE EVENT: CHASE SPILLOVER</div>
+            <div class="sys-time" id="sys-time">SYS.TIME: 00:00:00</div>
+        </header>
+
+        <!-- MAIN LAYOUT -->
+        <main class="main-content">
+            <!-- LEFT PANEL: Situation & Intel -->
+            <div class="side-panel left-panel">
+                <section class="panel-section">
+                    <h2 class="panel-header">SITUATION OVERVIEW</h2>
+                    <p class="text-sm">High-speed pursuit spilling into 3 zones simultaneously. Traffic signals offline.
+                        Civilian panic detected.</p>
+                </section>
+
+                <section class="panel-section">
+                    <h2 class="panel-header">ACTIVE ZONES</h2>
+                    <ul class="zone-list">
+                        <li class="zone-item text-danger" id="zone-hospital">
+                            <span class="label">HOSPITAL ZONE</span>
+                            <span class="status">CRITICAL</span>
+                        </li>
+                        <li class="zone-item text-warning" id="zone-school">
+                            <span class="label">SCHOOL ZONE</span>
+                            <span class="status">HIGH RISK</span>
+                        </li>
+                        <li class="zone-item text-danger" id="zone-business">
+                            <span class="label">BUSINESS DIST.</span>
+                            <span class="status">CHAOS SEVERE</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="panel-section threat-intel">
+                    <h2 class="panel-header">THREAT INTEL FEED</h2>
+                    <div class="intel-feed" id="intel-feed">
+                        <!-- Auto-populated via JS -->
+                    </div>
+                </section>
+            </div>
+
+            <!-- CENTER MAP -->
+            <div class="map-container">
+                <div class="map-overlay">LIVE SAT-LINK // SV-TRACKER</div>
+                <div class="map-grid" id="map-grid">
+                    <!-- Nodes injected by JS -->
+                    <div class="zone-highlight hospital-highlight">HOSPITAL SECTOR</div>
+                    <div class="zone-highlight school-highlight">SCHOOL SECTOR</div>
+                    <div class="zone-highlight business-highlight">BUSINESS DIST.</div>
+                </div>
+                <!-- Legend -->
+                <div class="map-legend">
+                    <div class="legend-item"><span class="node-legend node-suspect"></span> Suspect</div>
+                    <div class="legend-item"><span class="node-legend node-police"></span> Police</div>
+                    <div class="legend-item"><span class="node-legend node-ems"></span> EMS</div>
+                    <div class="legend-item"><span class="node-legend node-civ"></span> Civilian</div>
+                </div>
+            </div>
+
+            <!-- RIGHT PANEL: Controls & Metrics -->
+            <div class="side-panel right-panel">
+                <section class="panel-section action-panel">
+                    <h2 class="panel-header text-cyan">TACTICAL RESPONSE</h2>
+                    <div class="constraint-warning">CONSTRAINT: Cannot stop chase by force. You can only redirect chaos
+                        and manage civilian safety.</div>
+                    <div class="control-actions">
+                        <button class="action-btn" id="btn-ems" onclick="triggerAction('EMS_REROUTE')"
+                            aria-label="Re-route EMS vehicles">
+                            <span class="btn-title" id="title-ems">[EXECUTE] RE-ROUTE EMS</span>
+                            <span class="btn-desc">Clear safe corridors and divert ambulances away from the active
+                                pursuit path.</span>
+                        </button>
+                        <button class="action-btn" id="btn-civ" onclick="triggerAction('WARN_CIVILIANS')"
+                            aria-label="Send Civilian Warning">
+                            <span class="btn-title" id="title-civ">[EXECUTE] CIVILIAN WARNING</span>
+                            <span class="btn-desc">Broadcast emergency alerts forcing civilian vehicles to steer clear
+                                of central zones.</span>
+                        </button>
+                        <button class="action-btn" id="btn-impact" onclick="triggerAction('CONTAIN_IMPACT')"
+                            aria-label="Contain Chase Impact">
+                            <span class="btn-title" id="title-impact">[EXECUTE] CONTAIN IMPACT</span>
+                            <span class="btn-desc">Intentionally jam surrounding traffic to block suspect from spreading
+                                chaos.</span>
+                        </button>
+                    </div>
+                </section>
+
+                <section class="panel-section">
+                    <h2 class="panel-header">LIVE METRICS</h2>
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-label">CIVILIAN DANGER</div>
+                            <div class="metric-value text-danger" id="metric-danger">89%</div>
+                            <div class="metric-bar-bg">
+                                <div class="metric-bar danger-bar" id="bar-danger" style="width: 89%;"></div>
+                            </div>
+                            <div class="metric-trend" id="trend-danger"></div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-label">TRAFFIC LOAD</div>
+                            <div class="metric-value text-warning" id="metric-load">124%</div>
+                            <div class="metric-bar-bg">
+                                <div class="metric-bar warning-bar" id="bar-load" style="width: 100%;"></div>
+                            </div>
+                            <div class="metric-trend" id="trend-load"></div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-label">CHASE SPEED</div>
+                            <div class="metric-value text-cyan" id="metric-speed">115 MPH</div>
+                            <div class="metric-bar-bg">
+                                <div class="metric-bar cyan-bar" id="bar-speed" style="width: 70%;"></div>
+                            </div>
+                            <div class="metric-trend" id="trend-speed"></div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-label">SYSTEM STRESS</div>
+                            <div class="metric-value text-danger" id="metric-stress">CRITICAL</div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
