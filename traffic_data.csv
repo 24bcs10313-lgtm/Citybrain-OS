@@ -1,0 +1,1001 @@
+Date,Hour,Weather,Severity,Location,Vehicles_Involved
+2023-01-01 00:00:00.000000,6,Clear,Minor,Industrial Area,1
+2023-01-01 08:44:41.081081,19,Rain,Minor,Highway 1,1
+2023-01-01 17:29:22.162162,14,Clear,Minor,Industrial Area,2
+2023-01-02 02:14:03.243243,10,Clear,Minor,Highway 1,2
+2023-01-02 10:58:44.324324,7,Clear,Severe,Downtown,4
+2023-01-02 19:43:25.405405,20,Clear,Minor,Industrial Area,2
+2023-01-03 04:28:06.486486,6,Clear,Severe,Industrial Area,2
+2023-01-03 13:12:47.567567,18,Clear,Minor,Downtown,3
+2023-01-03 21:57:28.648648,22,Clear,Minor,Industrial Area,4
+2023-01-04 06:42:09.729729,10,Clear,Minor,Highway 1,4
+2023-01-04 15:26:50.810810,10,Clear,Minor,Industrial Area,4
+2023-01-05 00:11:31.891891,23,Snow,Minor,Suburbs,3
+2023-01-05 08:56:12.972972,20,Clear,Minor,North Side,2
+2023-01-05 17:40:54.054054,3,Rain,Minor,Highway 1,4
+2023-01-06 02:25:35.135135,7,Clear,Minor,Suburbs,4
+2023-01-06 11:10:16.216216,23,Rain,Minor,Downtown,1
+2023-01-06 19:54:57.297297,2,Rain,Minor,Highway 1,4
+2023-01-07 04:39:38.378378,21,Clear,Minor,North Side,2
+2023-01-07 13:24:19.459459,20,Clear,Moderate,North Side,2
+2023-01-07 22:09:00.540540,1,Clear,Minor,Downtown,1
+2023-01-08 06:53:41.621621,23,Clear,Minor,Downtown,4
+2023-01-08 15:38:22.702702,11,Fog,Severe,Highway 1,4
+2023-01-09 00:23:03.783783,5,Rain,Minor,Industrial Area,4
+2023-01-09 09:07:44.864864,1,Snow,Minor,Downtown,3
+2023-01-09 17:52:25.945945,20,Clear,Severe,Industrial Area,4
+2023-01-10 02:37:07.027027,0,Rain,Minor,Suburbs,2
+2023-01-10 11:21:48.108108,11,Fog,Minor,North Side,2
+2023-01-10 20:06:29.189189,21,Clear,Minor,Industrial Area,3
+2023-01-11 04:51:10.270270,11,Clear,Minor,North Side,3
+2023-01-11 13:35:51.351351,16,Rain,Minor,Industrial Area,4
+2023-01-11 22:20:32.432432,9,Clear,Minor,Suburbs,1
+2023-01-12 07:05:13.513513,15,Rain,Minor,Downtown,3
+2023-01-12 15:49:54.594594,14,Clear,Minor,Suburbs,3
+2023-01-13 00:34:35.675675,14,Rain,Severe,Downtown,4
+2023-01-13 09:19:16.756756,18,Clear,Moderate,Downtown,4
+2023-01-13 18:03:57.837837,11,Clear,Minor,North Side,3
+2023-01-14 02:48:38.918918,22,Clear,Minor,Suburbs,1
+2023-01-14 11:33:20.000000,19,Rain,Minor,Industrial Area,3
+2023-01-14 20:18:01.081081,2,Rain,Minor,Suburbs,4
+2023-01-15 05:02:42.162162,4,Clear,Minor,North Side,4
+2023-01-15 13:47:23.243243,18,Clear,Minor,Downtown,3
+2023-01-15 22:32:04.324324,6,Fog,Moderate,North Side,1
+2023-01-16 07:16:45.405405,20,Clear,Minor,Highway 1,3
+2023-01-16 16:01:26.486486,8,Rain,Minor,Highway 1,3
+2023-01-17 00:46:07.567567,6,Clear,Minor,Industrial Area,4
+2023-01-17 09:30:48.648648,17,Clear,Minor,North Side,1
+2023-01-17 18:15:29.729729,3,Clear,Moderate,Industrial Area,2
+2023-01-18 03:00:10.810810,13,Clear,Moderate,Industrial Area,1
+2023-01-18 11:44:51.891891,17,Rain,Moderate,Highway 1,3
+2023-01-18 20:29:32.972972,8,Clear,Minor,Industrial Area,3
+2023-01-19 05:14:14.054054,20,Clear,Minor,Highway 1,3
+2023-01-19 13:58:55.135135,1,Fog,Minor,Downtown,1
+2023-01-19 22:43:36.216216,19,Clear,Minor,North Side,4
+2023-01-20 07:28:17.297297,14,Clear,Minor,Industrial Area,3
+2023-01-20 16:12:58.378378,6,Fog,Moderate,Highway 1,3
+2023-01-21 00:57:39.459459,11,Rain,Minor,Suburbs,1
+2023-01-21 09:42:20.540540,7,Clear,Minor,Industrial Area,2
+2023-01-21 18:27:01.621621,14,Fog,Minor,Downtown,2
+2023-01-22 03:11:42.702702,2,Rain,Minor,Downtown,4
+2023-01-22 11:56:23.783783,13,Clear,Minor,Suburbs,4
+2023-01-22 20:41:04.864864,16,Clear,Severe,Highway 1,3
+2023-01-23 05:25:45.945945,3,Rain,Moderate,Industrial Area,1
+2023-01-23 14:10:27.027027,17,Rain,Severe,Highway 1,3
+2023-01-23 22:55:08.108108,7,Clear,Minor,Downtown,4
+2023-01-24 07:39:49.189189,3,Fog,Minor,Highway 1,1
+2023-01-24 16:24:30.270270,1,Rain,Minor,Downtown,1
+2023-01-25 01:09:11.351351,5,Clear,Minor,Highway 1,4
+2023-01-25 09:53:52.432432,21,Clear,Moderate,Suburbs,2
+2023-01-25 18:38:33.513513,9,Clear,Minor,North Side,2
+2023-01-26 03:23:14.594594,3,Rain,Minor,Suburbs,1
+2023-01-26 12:07:55.675675,21,Clear,Minor,Suburbs,3
+2023-01-26 20:52:36.756756,17,Clear,Minor,North Side,2
+2023-01-27 05:37:17.837837,11,Rain,Moderate,North Side,3
+2023-01-27 14:21:58.918918,1,Fog,Minor,Industrial Area,2
+2023-01-27 23:06:40.000000,9,Clear,Minor,Industrial Area,2
+2023-01-28 07:51:21.081081,3,Rain,Minor,Suburbs,3
+2023-01-28 16:36:02.162162,13,Clear,Minor,Suburbs,4
+2023-01-29 01:20:43.243243,15,Rain,Moderate,Downtown,2
+2023-01-29 10:05:24.324324,14,Clear,Moderate,Downtown,2
+2023-01-29 18:50:05.405405,7,Clear,Severe,Industrial Area,3
+2023-01-30 03:34:46.486486,13,Rain,Moderate,Industrial Area,4
+2023-01-30 12:19:27.567567,22,Clear,Minor,Downtown,2
+2023-01-30 21:04:08.648648,7,Clear,Minor,Downtown,2
+2023-01-31 05:48:49.729729,20,Rain,Minor,Highway 1,4
+2023-01-31 14:33:30.810810,15,Rain,Minor,Highway 1,2
+2023-01-31 23:18:11.891891,12,Rain,Moderate,Downtown,4
+2023-02-01 08:02:52.972972,17,Rain,Minor,Highway 1,4
+2023-02-01 16:47:34.054054,14,Clear,Severe,North Side,3
+2023-02-02 01:32:15.135135,20,Clear,Minor,Industrial Area,1
+2023-02-02 10:16:56.216216,23,Clear,Minor,Industrial Area,4
+2023-02-02 19:01:37.297297,12,Clear,Minor,Downtown,3
+2023-02-03 03:46:18.378378,8,Fog,Moderate,Suburbs,1
+2023-02-03 12:30:59.459459,14,Clear,Minor,Downtown,2
+2023-02-03 21:15:40.540540,12,Clear,Minor,Highway 1,1
+2023-02-04 06:00:21.621621,0,Clear,Minor,Suburbs,4
+2023-02-04 14:45:02.702702,6,Fog,Minor,Highway 1,4
+2023-02-04 23:29:43.783783,8,Clear,Minor,North Side,4
+2023-02-05 08:14:24.864864,23,Clear,Moderate,Highway 1,4
+2023-02-05 16:59:05.945945,0,Clear,Minor,North Side,4
+2023-02-06 01:43:47.027027,11,Rain,Minor,North Side,3
+2023-02-06 10:28:28.108108,7,Clear,Minor,Highway 1,4
+2023-02-06 19:13:09.189189,23,Fog,Minor,Highway 1,3
+2023-02-07 03:57:50.270270,10,Fog,Moderate,North Side,2
+2023-02-07 12:42:31.351351,18,Clear,Minor,Suburbs,4
+2023-02-07 21:27:12.432432,16,Rain,Minor,North Side,4
+2023-02-08 06:11:53.513513,7,Fog,Minor,Industrial Area,1
+2023-02-08 14:56:34.594594,2,Rain,Severe,North Side,2
+2023-02-08 23:41:15.675675,2,Clear,Moderate,Suburbs,4
+2023-02-09 08:25:56.756756,0,Clear,Minor,Industrial Area,4
+2023-02-09 17:10:37.837837,4,Rain,Minor,Downtown,2
+2023-02-10 01:55:18.918918,9,Clear,Minor,Downtown,3
+2023-02-10 10:40:00.000000,6,Rain,Moderate,Suburbs,4
+2023-02-10 19:24:41.081081,8,Fog,Minor,North Side,1
+2023-02-11 04:09:22.162162,6,Fog,Minor,Highway 1,4
+2023-02-11 12:54:03.243243,8,Clear,Minor,Suburbs,1
+2023-02-11 21:38:44.324324,7,Clear,Minor,Industrial Area,1
+2023-02-12 06:23:25.405405,11,Snow,Minor,Industrial Area,4
+2023-02-12 15:08:06.486486,1,Rain,Moderate,Downtown,4
+2023-02-12 23:52:47.567567,0,Clear,Minor,Industrial Area,1
+2023-02-13 08:37:28.648648,15,Fog,Minor,Suburbs,2
+2023-02-13 17:22:09.729729,22,Fog,Minor,Industrial Area,2
+2023-02-14 02:06:50.810810,22,Clear,Severe,Suburbs,4
+2023-02-14 10:51:31.891891,23,Clear,Minor,Highway 1,3
+2023-02-14 19:36:12.972972,4,Clear,Moderate,Downtown,2
+2023-02-15 04:20:54.054054,2,Clear,Minor,Industrial Area,4
+2023-02-15 13:05:35.135135,11,Clear,Minor,Suburbs,2
+2023-02-15 21:50:16.216216,7,Rain,Minor,North Side,3
+2023-02-16 06:34:57.297297,21,Clear,Minor,Downtown,4
+2023-02-16 15:19:38.378378,2,Clear,Minor,Highway 1,3
+2023-02-17 00:04:19.459459,0,Clear,Moderate,Suburbs,4
+2023-02-17 08:49:00.540540,2,Clear,Minor,Highway 1,3
+2023-02-17 17:33:41.621621,4,Fog,Minor,Highway 1,2
+2023-02-18 02:18:22.702702,14,Clear,Minor,Industrial Area,2
+2023-02-18 11:03:03.783783,13,Clear,Severe,Industrial Area,3
+2023-02-18 19:47:44.864864,2,Rain,Moderate,Suburbs,3
+2023-02-19 04:32:25.945945,0,Clear,Minor,North Side,3
+2023-02-19 13:17:07.027027,4,Clear,Severe,Suburbs,4
+2023-02-19 22:01:48.108108,22,Clear,Minor,North Side,2
+2023-02-20 06:46:29.189189,13,Clear,Minor,Highway 1,4
+2023-02-20 15:31:10.270270,6,Clear,Moderate,Downtown,2
+2023-02-21 00:15:51.351351,8,Clear,Moderate,Suburbs,1
+2023-02-21 09:00:32.432432,14,Clear,Minor,Suburbs,4
+2023-02-21 17:45:13.513513,14,Fog,Minor,North Side,2
+2023-02-22 02:29:54.594594,9,Clear,Minor,Highway 1,2
+2023-02-22 11:14:35.675675,12,Clear,Severe,Highway 1,4
+2023-02-22 19:59:16.756756,18,Rain,Minor,North Side,4
+2023-02-23 04:43:57.837837,6,Clear,Minor,Highway 1,2
+2023-02-23 13:28:38.918918,16,Rain,Minor,Industrial Area,4
+2023-02-23 22:13:20.000000,19,Clear,Minor,Downtown,3
+2023-02-24 06:58:01.081081,3,Snow,Minor,Suburbs,4
+2023-02-24 15:42:42.162162,4,Clear,Severe,Downtown,4
+2023-02-25 00:27:23.243243,22,Clear,Minor,Suburbs,4
+2023-02-25 09:12:04.324324,6,Clear,Minor,Industrial Area,2
+2023-02-25 17:56:45.405405,12,Snow,Minor,Highway 1,3
+2023-02-26 02:41:26.486486,14,Clear,Moderate,North Side,1
+2023-02-26 11:26:07.567567,10,Clear,Minor,Industrial Area,1
+2023-02-26 20:10:48.648648,3,Clear,Minor,Downtown,3
+2023-02-27 04:55:29.729729,12,Rain,Moderate,North Side,3
+2023-02-27 13:40:10.810810,6,Clear,Moderate,Highway 1,3
+2023-02-27 22:24:51.891891,18,Fog,Moderate,Industrial Area,2
+2023-02-28 07:09:32.972972,21,Clear,Severe,North Side,1
+2023-02-28 15:54:14.054054,1,Clear,Minor,Industrial Area,3
+2023-03-01 00:38:55.135135,9,Clear,Moderate,Industrial Area,2
+2023-03-01 09:23:36.216216,12,Clear,Minor,Highway 1,1
+2023-03-01 18:08:17.297297,20,Clear,Moderate,Suburbs,4
+2023-03-02 02:52:58.378378,5,Clear,Moderate,North Side,2
+2023-03-02 11:37:39.459459,11,Rain,Moderate,Highway 1,1
+2023-03-02 20:22:20.540540,11,Clear,Minor,Industrial Area,2
+2023-03-03 05:07:01.621621,19,Clear,Minor,Highway 1,1
+2023-03-03 13:51:42.702702,10,Clear,Minor,Suburbs,1
+2023-03-03 22:36:23.783783,22,Clear,Severe,North Side,4
+2023-03-04 07:21:04.864864,6,Clear,Severe,Suburbs,2
+2023-03-04 16:05:45.945945,0,Clear,Minor,Downtown,3
+2023-03-05 00:50:27.027027,0,Clear,Minor,North Side,4
+2023-03-05 09:35:08.108108,19,Fog,Minor,Suburbs,4
+2023-03-05 18:19:49.189189,12,Fog,Moderate,Industrial Area,1
+2023-03-06 03:04:30.270270,8,Clear,Moderate,North Side,3
+2023-03-06 11:49:11.351351,2,Clear,Minor,North Side,2
+2023-03-06 20:33:52.432432,6,Rain,Minor,Highway 1,3
+2023-03-07 05:18:33.513513,5,Clear,Moderate,Industrial Area,3
+2023-03-07 14:03:14.594594,7,Clear,Moderate,Downtown,3
+2023-03-07 22:47:55.675675,8,Clear,Minor,Suburbs,3
+2023-03-08 07:32:36.756756,4,Rain,Minor,Highway 1,3
+2023-03-08 16:17:17.837837,0,Rain,Minor,Suburbs,1
+2023-03-09 01:01:58.918918,18,Clear,Minor,Downtown,1
+2023-03-09 09:46:40.000000,9,Clear,Minor,Downtown,4
+2023-03-09 18:31:21.081081,11,Clear,Minor,North Side,1
+2023-03-10 03:16:02.162162,23,Rain,Moderate,Downtown,4
+2023-03-10 12:00:43.243243,14,Clear,Minor,Suburbs,4
+2023-03-10 20:45:24.324324,21,Clear,Moderate,Industrial Area,2
+2023-03-11 05:30:05.405405,23,Rain,Minor,Industrial Area,3
+2023-03-11 14:14:46.486486,8,Clear,Minor,North Side,1
+2023-03-11 22:59:27.567567,19,Rain,Minor,Suburbs,2
+2023-03-12 07:44:08.648648,16,Clear,Minor,Suburbs,1
+2023-03-12 16:28:49.729729,16,Clear,Moderate,Downtown,4
+2023-03-13 01:13:30.810810,19,Clear,Severe,Suburbs,1
+2023-03-13 09:58:11.891891,11,Rain,Minor,Highway 1,3
+2023-03-13 18:42:52.972972,6,Fog,Minor,Downtown,4
+2023-03-14 03:27:34.054054,1,Rain,Moderate,Highway 1,4
+2023-03-14 12:12:15.135135,2,Clear,Minor,North Side,2
+2023-03-14 20:56:56.216216,16,Rain,Minor,Industrial Area,3
+2023-03-15 05:41:37.297297,4,Clear,Moderate,North Side,4
+2023-03-15 14:26:18.378378,16,Clear,Minor,Industrial Area,3
+2023-03-15 23:10:59.459459,23,Fog,Minor,North Side,1
+2023-03-16 07:55:40.540540,16,Clear,Minor,Suburbs,3
+2023-03-16 16:40:21.621621,16,Clear,Moderate,Highway 1,4
+2023-03-17 01:25:02.702702,1,Clear,Minor,Industrial Area,2
+2023-03-17 10:09:43.783783,1,Clear,Minor,Downtown,4
+2023-03-17 18:54:24.864864,21,Clear,Moderate,Highway 1,3
+2023-03-18 03:39:05.945945,22,Clear,Minor,Downtown,3
+2023-03-18 12:23:47.027027,4,Clear,Moderate,Highway 1,4
+2023-03-18 21:08:28.108108,0,Fog,Minor,Highway 1,3
+2023-03-19 05:53:09.189189,0,Rain,Severe,North Side,1
+2023-03-19 14:37:50.270270,18,Clear,Minor,Industrial Area,4
+2023-03-19 23:22:31.351351,1,Clear,Minor,Industrial Area,2
+2023-03-20 08:07:12.432432,20,Clear,Minor,Highway 1,4
+2023-03-20 16:51:53.513513,11,Clear,Minor,Suburbs,1
+2023-03-21 01:36:34.594594,5,Clear,Moderate,Suburbs,1
+2023-03-21 10:21:15.675675,22,Rain,Severe,Downtown,1
+2023-03-21 19:05:56.756756,3,Clear,Minor,Downtown,1
+2023-03-22 03:50:37.837837,22,Clear,Minor,North Side,1
+2023-03-22 12:35:18.918918,10,Clear,Moderate,Highway 1,2
+2023-03-22 21:20:00.000000,23,Clear,Moderate,Downtown,3
+2023-03-23 06:04:41.081081,16,Fog,Minor,Downtown,1
+2023-03-23 14:49:22.162162,5,Rain,Minor,Highway 1,1
+2023-03-23 23:34:03.243243,23,Clear,Minor,North Side,4
+2023-03-24 08:18:44.324324,4,Fog,Minor,Downtown,2
+2023-03-24 17:03:25.405405,19,Clear,Minor,North Side,2
+2023-03-25 01:48:06.486486,1,Fog,Minor,Industrial Area,3
+2023-03-25 10:32:47.567567,5,Rain,Minor,North Side,2
+2023-03-25 19:17:28.648648,21,Clear,Moderate,Suburbs,4
+2023-03-26 04:02:09.729729,10,Clear,Minor,Suburbs,4
+2023-03-26 12:46:50.810810,15,Clear,Minor,North Side,3
+2023-03-26 21:31:31.891891,15,Clear,Minor,Suburbs,4
+2023-03-27 06:16:12.972972,0,Rain,Minor,Industrial Area,1
+2023-03-27 15:00:54.054054,8,Clear,Minor,Highway 1,1
+2023-03-27 23:45:35.135135,5,Clear,Minor,Suburbs,4
+2023-03-28 08:30:16.216216,15,Rain,Minor,Suburbs,3
+2023-03-28 17:14:57.297297,2,Snow,Minor,North Side,2
+2023-03-29 01:59:38.378378,19,Clear,Minor,Industrial Area,3
+2023-03-29 10:44:19.459459,3,Clear,Minor,Highway 1,2
+2023-03-29 19:29:00.540540,18,Clear,Moderate,North Side,4
+2023-03-30 04:13:41.621621,2,Clear,Minor,North Side,4
+2023-03-30 12:58:22.702702,18,Fog,Moderate,Industrial Area,1
+2023-03-30 21:43:03.783783,19,Clear,Minor,Highway 1,2
+2023-03-31 06:27:44.864864,6,Clear,Minor,Industrial Area,3
+2023-03-31 15:12:25.945945,19,Clear,Minor,Highway 1,4
+2023-03-31 23:57:07.027027,8,Clear,Minor,Industrial Area,3
+2023-04-01 08:41:48.108108,0,Rain,Moderate,North Side,1
+2023-04-01 17:26:29.189189,7,Rain,Moderate,North Side,2
+2023-04-02 02:11:10.270270,6,Clear,Moderate,Downtown,2
+2023-04-02 10:55:51.351351,17,Clear,Minor,Suburbs,4
+2023-04-02 19:40:32.432432,7,Clear,Minor,Industrial Area,2
+2023-04-03 04:25:13.513513,0,Fog,Minor,Downtown,4
+2023-04-03 13:09:54.594594,10,Fog,Minor,Suburbs,1
+2023-04-03 21:54:35.675675,17,Clear,Minor,Industrial Area,2
+2023-04-04 06:39:16.756756,22,Rain,Minor,Highway 1,4
+2023-04-04 15:23:57.837837,9,Rain,Minor,Suburbs,3
+2023-04-05 00:08:38.918918,2,Clear,Minor,North Side,4
+2023-04-05 08:53:20.000000,6,Fog,Moderate,Downtown,2
+2023-04-05 17:38:01.081081,15,Clear,Severe,Suburbs,1
+2023-04-06 02:22:42.162162,15,Clear,Severe,Suburbs,2
+2023-04-06 11:07:23.243243,19,Clear,Minor,North Side,2
+2023-04-06 19:52:04.324324,16,Clear,Minor,Industrial Area,4
+2023-04-07 04:36:45.405405,1,Clear,Minor,Highway 1,3
+2023-04-07 13:21:26.486486,0,Rain,Moderate,North Side,2
+2023-04-07 22:06:07.567567,15,Clear,Minor,Highway 1,3
+2023-04-08 06:50:48.648648,11,Rain,Minor,Industrial Area,4
+2023-04-08 15:35:29.729729,4,Clear,Moderate,Suburbs,3
+2023-04-09 00:20:10.810810,4,Clear,Minor,Highway 1,4
+2023-04-09 09:04:51.891891,22,Clear,Minor,Downtown,1
+2023-04-09 17:49:32.972972,8,Clear,Minor,Downtown,3
+2023-04-10 02:34:14.054054,8,Rain,Minor,North Side,3
+2023-04-10 11:18:55.135135,2,Clear,Minor,Industrial Area,1
+2023-04-10 20:03:36.216216,18,Clear,Minor,North Side,3
+2023-04-11 04:48:17.297297,15,Clear,Minor,North Side,1
+2023-04-11 13:32:58.378378,15,Rain,Minor,North Side,2
+2023-04-11 22:17:39.459459,2,Fog,Moderate,Downtown,4
+2023-04-12 07:02:20.540540,19,Rain,Minor,Downtown,1
+2023-04-12 15:47:01.621621,23,Clear,Minor,North Side,3
+2023-04-13 00:31:42.702702,21,Clear,Minor,Downtown,1
+2023-04-13 09:16:23.783783,23,Clear,Severe,Industrial Area,3
+2023-04-13 18:01:04.864864,0,Clear,Minor,North Side,2
+2023-04-14 02:45:45.945945,23,Clear,Minor,Downtown,1
+2023-04-14 11:30:27.027027,19,Clear,Moderate,Highway 1,2
+2023-04-14 20:15:08.108108,10,Clear,Moderate,North Side,4
+2023-04-15 04:59:49.189189,16,Clear,Minor,North Side,3
+2023-04-15 13:44:30.270270,7,Rain,Moderate,Industrial Area,3
+2023-04-15 22:29:11.351351,3,Clear,Minor,Suburbs,2
+2023-04-16 07:13:52.432432,5,Clear,Minor,Suburbs,4
+2023-04-16 15:58:33.513513,7,Rain,Minor,Industrial Area,1
+2023-04-17 00:43:14.594594,19,Clear,Minor,Industrial Area,1
+2023-04-17 09:27:55.675675,2,Rain,Moderate,Industrial Area,3
+2023-04-17 18:12:36.756756,15,Clear,Minor,Suburbs,2
+2023-04-18 02:57:17.837837,2,Clear,Minor,Industrial Area,2
+2023-04-18 11:41:58.918918,17,Rain,Moderate,Downtown,1
+2023-04-18 20:26:40.000000,13,Rain,Moderate,North Side,4
+2023-04-19 05:11:21.081081,17,Rain,Minor,North Side,4
+2023-04-19 13:56:02.162162,1,Clear,Minor,Highway 1,1
+2023-04-19 22:40:43.243243,21,Clear,Minor,Highway 1,1
+2023-04-20 07:25:24.324324,2,Clear,Moderate,North Side,2
+2023-04-20 16:10:05.405405,15,Clear,Minor,Downtown,4
+2023-04-21 00:54:46.486486,8,Fog,Severe,Suburbs,1
+2023-04-21 09:39:27.567567,3,Clear,Minor,Suburbs,1
+2023-04-21 18:24:08.648648,0,Snow,Minor,Downtown,3
+2023-04-22 03:08:49.729729,3,Clear,Minor,Suburbs,1
+2023-04-22 11:53:30.810810,0,Clear,Minor,Industrial Area,1
+2023-04-22 20:38:11.891891,13,Clear,Minor,North Side,4
+2023-04-23 05:22:52.972972,20,Fog,Severe,North Side,2
+2023-04-23 14:07:34.054054,15,Rain,Minor,Downtown,4
+2023-04-23 22:52:15.135135,19,Rain,Minor,Suburbs,2
+2023-04-24 07:36:56.216216,23,Rain,Moderate,Highway 1,3
+2023-04-24 16:21:37.297297,7,Rain,Minor,Highway 1,1
+2023-04-25 01:06:18.378378,6,Rain,Moderate,Suburbs,3
+2023-04-25 09:50:59.459459,2,Clear,Minor,Highway 1,2
+2023-04-25 18:35:40.540540,16,Clear,Minor,Downtown,4
+2023-04-26 03:20:21.621621,0,Clear,Minor,Downtown,4
+2023-04-26 12:05:02.702702,15,Snow,Minor,Suburbs,3
+2023-04-26 20:49:43.783783,11,Fog,Severe,Highway 1,2
+2023-04-27 05:34:24.864864,18,Clear,Minor,Downtown,3
+2023-04-27 14:19:05.945945,21,Rain,Minor,Downtown,3
+2023-04-27 23:03:47.027027,22,Fog,Minor,Industrial Area,1
+2023-04-28 07:48:28.108108,21,Clear,Minor,Industrial Area,3
+2023-04-28 16:33:09.189189,13,Clear,Moderate,Downtown,1
+2023-04-29 01:17:50.270270,5,Fog,Minor,Suburbs,1
+2023-04-29 10:02:31.351351,5,Clear,Minor,North Side,4
+2023-04-29 18:47:12.432432,12,Rain,Severe,North Side,1
+2023-04-30 03:31:53.513513,18,Clear,Minor,Downtown,1
+2023-04-30 12:16:34.594594,21,Fog,Severe,Downtown,4
+2023-04-30 21:01:15.675675,7,Snow,Minor,Downtown,3
+2023-05-01 05:45:56.756756,1,Fog,Minor,Suburbs,2
+2023-05-01 14:30:37.837837,20,Clear,Minor,Industrial Area,2
+2023-05-01 23:15:18.918918,0,Fog,Moderate,Downtown,2
+2023-05-02 08:00:00.000000,14,Rain,Severe,Downtown,3
+2023-05-02 16:44:41.081081,0,Clear,Minor,Highway 1,1
+2023-05-03 01:29:22.162162,4,Rain,Minor,Suburbs,2
+2023-05-03 10:14:03.243243,15,Clear,Minor,Downtown,3
+2023-05-03 18:58:44.324324,18,Clear,Minor,Highway 1,1
+2023-05-04 03:43:25.405405,3,Clear,Minor,North Side,4
+2023-05-04 12:28:06.486486,2,Clear,Severe,Downtown,2
+2023-05-04 21:12:47.567567,16,Clear,Minor,Downtown,1
+2023-05-05 05:57:28.648648,16,Rain,Minor,Highway 1,2
+2023-05-05 14:42:09.729729,11,Clear,Minor,Suburbs,2
+2023-05-05 23:26:50.810810,13,Rain,Minor,Downtown,2
+2023-05-06 08:11:31.891891,20,Clear,Minor,North Side,1
+2023-05-06 16:56:12.972972,5,Clear,Minor,Downtown,3
+2023-05-07 01:40:54.054054,2,Clear,Moderate,North Side,1
+2023-05-07 10:25:35.135135,8,Rain,Minor,Industrial Area,2
+2023-05-07 19:10:16.216216,4,Clear,Minor,Industrial Area,1
+2023-05-08 03:54:57.297297,23,Rain,Minor,North Side,4
+2023-05-08 12:39:38.378378,16,Fog,Moderate,Suburbs,3
+2023-05-08 21:24:19.459459,13,Rain,Moderate,Downtown,1
+2023-05-09 06:09:00.540540,20,Clear,Minor,Downtown,4
+2023-05-09 14:53:41.621621,2,Clear,Moderate,Industrial Area,3
+2023-05-09 23:38:22.702702,0,Fog,Minor,North Side,4
+2023-05-10 08:23:03.783783,19,Clear,Minor,Downtown,3
+2023-05-10 17:07:44.864864,20,Fog,Minor,Downtown,1
+2023-05-11 01:52:25.945945,22,Clear,Minor,Suburbs,4
+2023-05-11 10:37:07.027027,0,Fog,Minor,Highway 1,2
+2023-05-11 19:21:48.108108,2,Rain,Severe,Industrial Area,4
+2023-05-12 04:06:29.189189,17,Snow,Moderate,Industrial Area,3
+2023-05-12 12:51:10.270270,9,Clear,Minor,Highway 1,1
+2023-05-12 21:35:51.351351,21,Rain,Minor,Downtown,3
+2023-05-13 06:20:32.432432,2,Clear,Minor,Suburbs,4
+2023-05-13 15:05:13.513513,7,Clear,Minor,Suburbs,4
+2023-05-13 23:49:54.594594,13,Rain,Minor,Industrial Area,2
+2023-05-14 08:34:35.675675,23,Fog,Minor,Suburbs,1
+2023-05-14 17:19:16.756756,17,Snow,Minor,Highway 1,1
+2023-05-15 02:03:57.837837,14,Rain,Moderate,Downtown,4
+2023-05-15 10:48:38.918918,21,Clear,Minor,Highway 1,1
+2023-05-15 19:33:20.000000,22,Clear,Minor,North Side,2
+2023-05-16 04:18:01.081081,1,Rain,Moderate,Industrial Area,3
+2023-05-16 13:02:42.162162,9,Clear,Minor,Suburbs,1
+2023-05-16 21:47:23.243243,1,Clear,Minor,North Side,4
+2023-05-17 06:32:04.324324,16,Clear,Minor,Suburbs,3
+2023-05-17 15:16:45.405405,7,Clear,Minor,Downtown,3
+2023-05-18 00:01:26.486486,0,Clear,Moderate,Downtown,2
+2023-05-18 08:46:07.567567,8,Clear,Minor,Downtown,4
+2023-05-18 17:30:48.648648,10,Clear,Minor,Suburbs,1
+2023-05-19 02:15:29.729729,21,Clear,Moderate,North Side,4
+2023-05-19 11:00:10.810810,15,Snow,Moderate,Downtown,3
+2023-05-19 19:44:51.891891,6,Clear,Moderate,North Side,4
+2023-05-20 04:29:32.972972,9,Clear,Minor,Suburbs,1
+2023-05-20 13:14:14.054054,22,Rain,Minor,North Side,1
+2023-05-20 21:58:55.135135,2,Clear,Severe,Suburbs,2
+2023-05-21 06:43:36.216216,17,Fog,Moderate,Suburbs,1
+2023-05-21 15:28:17.297297,23,Rain,Minor,Industrial Area,1
+2023-05-22 00:12:58.378378,12,Clear,Minor,Suburbs,4
+2023-05-22 08:57:39.459459,6,Clear,Minor,Suburbs,4
+2023-05-22 17:42:20.540540,3,Fog,Severe,Highway 1,3
+2023-05-23 02:27:01.621621,12,Fog,Minor,Downtown,2
+2023-05-23 11:11:42.702702,19,Clear,Minor,Industrial Area,4
+2023-05-23 19:56:23.783783,0,Rain,Minor,Industrial Area,1
+2023-05-24 04:41:04.864864,7,Clear,Minor,Industrial Area,3
+2023-05-24 13:25:45.945945,13,Snow,Moderate,Highway 1,4
+2023-05-24 22:10:27.027027,15,Clear,Minor,Suburbs,2
+2023-05-25 06:55:08.108108,13,Fog,Moderate,Downtown,2
+2023-05-25 15:39:49.189189,11,Rain,Severe,North Side,3
+2023-05-26 00:24:30.270270,18,Rain,Minor,Suburbs,3
+2023-05-26 09:09:11.351351,22,Clear,Minor,Highway 1,3
+2023-05-26 17:53:52.432432,14,Clear,Minor,Suburbs,3
+2023-05-27 02:38:33.513513,1,Clear,Moderate,Suburbs,3
+2023-05-27 11:23:14.594594,1,Clear,Minor,Highway 1,1
+2023-05-27 20:07:55.675675,22,Clear,Minor,Industrial Area,1
+2023-05-28 04:52:36.756756,21,Rain,Moderate,Industrial Area,4
+2023-05-28 13:37:17.837837,18,Clear,Minor,Downtown,2
+2023-05-28 22:21:58.918918,21,Clear,Severe,Downtown,1
+2023-05-29 07:06:40.000000,21,Snow,Minor,Industrial Area,1
+2023-05-29 15:51:21.081081,16,Fog,Minor,North Side,1
+2023-05-30 00:36:02.162162,19,Fog,Minor,Suburbs,4
+2023-05-30 09:20:43.243243,9,Snow,Moderate,North Side,3
+2023-05-30 18:05:24.324324,5,Clear,Minor,Suburbs,4
+2023-05-31 02:50:05.405405,14,Clear,Moderate,Industrial Area,2
+2023-05-31 11:34:46.486486,21,Rain,Severe,Downtown,2
+2023-05-31 20:19:27.567567,10,Rain,Minor,Downtown,2
+2023-06-01 05:04:08.648648,4,Clear,Severe,North Side,2
+2023-06-01 13:48:49.729729,0,Rain,Minor,Downtown,1
+2023-06-01 22:33:30.810810,7,Clear,Minor,Industrial Area,1
+2023-06-02 07:18:11.891891,20,Clear,Minor,North Side,4
+2023-06-02 16:02:52.972972,11,Clear,Moderate,Suburbs,3
+2023-06-03 00:47:34.054054,11,Clear,Minor,Downtown,2
+2023-06-03 09:32:15.135135,4,Clear,Minor,Highway 1,4
+2023-06-03 18:16:56.216216,6,Clear,Minor,Downtown,1
+2023-06-04 03:01:37.297297,3,Fog,Minor,Suburbs,1
+2023-06-04 11:46:18.378378,5,Clear,Minor,North Side,3
+2023-06-04 20:30:59.459459,12,Clear,Moderate,Suburbs,3
+2023-06-05 05:15:40.540540,19,Fog,Moderate,Highway 1,3
+2023-06-05 14:00:21.621621,14,Snow,Minor,Industrial Area,4
+2023-06-05 22:45:02.702702,2,Fog,Severe,Downtown,1
+2023-06-06 07:29:43.783783,22,Rain,Minor,North Side,1
+2023-06-06 16:14:24.864864,7,Rain,Severe,Industrial Area,3
+2023-06-07 00:59:05.945945,19,Clear,Minor,Suburbs,2
+2023-06-07 09:43:47.027027,15,Clear,Minor,North Side,3
+2023-06-07 18:28:28.108108,12,Clear,Minor,Industrial Area,4
+2023-06-08 03:13:09.189189,17,Clear,Moderate,North Side,3
+2023-06-08 11:57:50.270270,9,Clear,Minor,Highway 1,3
+2023-06-08 20:42:31.351351,18,Rain,Minor,Highway 1,4
+2023-06-09 05:27:12.432432,16,Clear,Minor,Downtown,3
+2023-06-09 14:11:53.513513,23,Clear,Minor,Downtown,1
+2023-06-09 22:56:34.594594,18,Clear,Minor,Highway 1,2
+2023-06-10 07:41:15.675675,22,Rain,Moderate,North Side,3
+2023-06-10 16:25:56.756756,4,Clear,Moderate,Highway 1,4
+2023-06-11 01:10:37.837837,20,Fog,Minor,Downtown,2
+2023-06-11 09:55:18.918918,22,Clear,Moderate,Highway 1,4
+2023-06-11 18:40:00.000000,8,Clear,Minor,Highway 1,2
+2023-06-12 03:24:41.081081,11,Clear,Moderate,North Side,2
+2023-06-12 12:09:22.162162,20,Rain,Moderate,Industrial Area,3
+2023-06-12 20:54:03.243243,0,Clear,Minor,Downtown,1
+2023-06-13 05:38:44.324324,0,Rain,Moderate,North Side,3
+2023-06-13 14:23:25.405405,14,Clear,Minor,Highway 1,4
+2023-06-13 23:08:06.486486,1,Clear,Minor,Highway 1,4
+2023-06-14 07:52:47.567567,21,Fog,Moderate,Industrial Area,2
+2023-06-14 16:37:28.648648,15,Rain,Minor,Downtown,2
+2023-06-15 01:22:09.729729,7,Rain,Minor,Downtown,1
+2023-06-15 10:06:50.810810,12,Fog,Minor,Suburbs,3
+2023-06-15 18:51:31.891891,20,Fog,Moderate,Downtown,4
+2023-06-16 03:36:12.972972,0,Rain,Minor,Industrial Area,2
+2023-06-16 12:20:54.054054,15,Rain,Minor,Suburbs,1
+2023-06-16 21:05:35.135135,6,Rain,Moderate,Suburbs,4
+2023-06-17 05:50:16.216216,4,Rain,Moderate,Highway 1,2
+2023-06-17 14:34:57.297297,21,Rain,Minor,Highway 1,4
+2023-06-17 23:19:38.378378,22,Rain,Minor,Downtown,1
+2023-06-18 08:04:19.459459,2,Clear,Minor,Suburbs,1
+2023-06-18 16:49:00.540540,11,Fog,Minor,Highway 1,4
+2023-06-19 01:33:41.621621,15,Fog,Minor,Industrial Area,3
+2023-06-19 10:18:22.702702,18,Clear,Moderate,Highway 1,4
+2023-06-19 19:03:03.783783,4,Rain,Minor,Highway 1,2
+2023-06-20 03:47:44.864864,21,Clear,Minor,Suburbs,3
+2023-06-20 12:32:25.945945,13,Clear,Minor,Suburbs,2
+2023-06-20 21:17:07.027027,4,Rain,Moderate,North Side,4
+2023-06-21 06:01:48.108108,14,Clear,Minor,Industrial Area,3
+2023-06-21 14:46:29.189189,16,Rain,Severe,Suburbs,2
+2023-06-21 23:31:10.270270,13,Rain,Minor,Downtown,4
+2023-06-22 08:15:51.351351,19,Clear,Minor,Industrial Area,4
+2023-06-22 17:00:32.432432,4,Clear,Minor,Industrial Area,3
+2023-06-23 01:45:13.513513,11,Clear,Minor,Suburbs,4
+2023-06-23 10:29:54.594594,15,Rain,Minor,Industrial Area,1
+2023-06-23 19:14:35.675675,15,Snow,Minor,Suburbs,2
+2023-06-24 03:59:16.756756,20,Rain,Minor,Highway 1,2
+2023-06-24 12:43:57.837837,6,Clear,Moderate,North Side,4
+2023-06-24 21:28:38.918918,3,Rain,Minor,Highway 1,4
+2023-06-25 06:13:20.000000,0,Clear,Moderate,Suburbs,1
+2023-06-25 14:58:01.081081,4,Rain,Minor,Suburbs,3
+2023-06-25 23:42:42.162162,22,Clear,Minor,Highway 1,4
+2023-06-26 08:27:23.243243,9,Rain,Minor,Downtown,4
+2023-06-26 17:12:04.324324,21,Clear,Minor,Downtown,4
+2023-06-27 01:56:45.405405,4,Snow,Minor,Downtown,4
+2023-06-27 10:41:26.486486,3,Clear,Minor,Suburbs,2
+2023-06-27 19:26:07.567567,1,Rain,Minor,Industrial Area,4
+2023-06-28 04:10:48.648648,19,Fog,Minor,Suburbs,2
+2023-06-28 12:55:29.729729,9,Clear,Minor,Industrial Area,4
+2023-06-28 21:40:10.810810,18,Fog,Severe,Highway 1,3
+2023-06-29 06:24:51.891891,0,Rain,Moderate,North Side,1
+2023-06-29 15:09:32.972972,23,Clear,Moderate,Industrial Area,3
+2023-06-29 23:54:14.054054,4,Clear,Moderate,Downtown,4
+2023-06-30 08:38:55.135135,12,Rain,Minor,Suburbs,4
+2023-06-30 17:23:36.216216,3,Clear,Minor,Highway 1,4
+2023-07-01 02:08:17.297297,15,Clear,Severe,Downtown,3
+2023-07-01 10:52:58.378378,23,Clear,Minor,Highway 1,4
+2023-07-01 19:37:39.459459,15,Rain,Minor,North Side,3
+2023-07-02 04:22:20.540540,22,Clear,Minor,Suburbs,2
+2023-07-02 13:07:01.621621,1,Fog,Minor,Suburbs,1
+2023-07-02 21:51:42.702702,16,Snow,Minor,North Side,1
+2023-07-03 06:36:23.783783,19,Snow,Moderate,Suburbs,3
+2023-07-03 15:21:04.864864,23,Rain,Minor,Industrial Area,2
+2023-07-04 00:05:45.945945,11,Clear,Minor,Highway 1,3
+2023-07-04 08:50:27.027027,17,Rain,Severe,Downtown,2
+2023-07-04 17:35:08.108108,2,Clear,Minor,North Side,4
+2023-07-05 02:19:49.189189,0,Clear,Minor,Industrial Area,2
+2023-07-05 11:04:30.270270,0,Clear,Minor,Downtown,2
+2023-07-05 19:49:11.351351,18,Clear,Moderate,Downtown,2
+2023-07-06 04:33:52.432432,10,Rain,Severe,North Side,1
+2023-07-06 13:18:33.513513,4,Rain,Minor,Industrial Area,2
+2023-07-06 22:03:14.594594,11,Clear,Moderate,Downtown,4
+2023-07-07 06:47:55.675675,2,Clear,Minor,Downtown,4
+2023-07-07 15:32:36.756756,0,Snow,Severe,Industrial Area,4
+2023-07-08 00:17:17.837837,0,Clear,Moderate,Suburbs,2
+2023-07-08 09:01:58.918918,7,Clear,Moderate,Downtown,3
+2023-07-08 17:46:40.000000,9,Clear,Minor,Highway 1,3
+2023-07-09 02:31:21.081081,10,Rain,Severe,Industrial Area,4
+2023-07-09 11:16:02.162162,11,Rain,Moderate,Downtown,1
+2023-07-09 20:00:43.243243,12,Clear,Minor,North Side,3
+2023-07-10 04:45:24.324324,11,Clear,Moderate,Highway 1,2
+2023-07-10 13:30:05.405405,13,Rain,Minor,Downtown,3
+2023-07-10 22:14:46.486486,1,Rain,Moderate,Highway 1,4
+2023-07-11 06:59:27.567567,18,Clear,Minor,Highway 1,1
+2023-07-11 15:44:08.648648,17,Snow,Moderate,Suburbs,3
+2023-07-12 00:28:49.729729,2,Clear,Minor,Highway 1,3
+2023-07-12 09:13:30.810810,22,Clear,Minor,Suburbs,4
+2023-07-12 17:58:11.891891,16,Fog,Minor,Industrial Area,1
+2023-07-13 02:42:52.972972,7,Clear,Minor,Suburbs,1
+2023-07-13 11:27:34.054054,9,Rain,Minor,North Side,4
+2023-07-13 20:12:15.135135,1,Clear,Minor,Downtown,2
+2023-07-14 04:56:56.216216,18,Clear,Minor,Industrial Area,3
+2023-07-14 13:41:37.297297,8,Snow,Minor,Industrial Area,2
+2023-07-14 22:26:18.378378,6,Clear,Minor,North Side,3
+2023-07-15 07:10:59.459459,3,Fog,Moderate,Suburbs,3
+2023-07-15 15:55:40.540540,20,Clear,Minor,Downtown,2
+2023-07-16 00:40:21.621621,17,Clear,Severe,Suburbs,4
+2023-07-16 09:25:02.702702,12,Clear,Moderate,Highway 1,4
+2023-07-16 18:09:43.783783,10,Rain,Minor,Suburbs,3
+2023-07-17 02:54:24.864864,23,Clear,Minor,Industrial Area,4
+2023-07-17 11:39:05.945945,3,Fog,Moderate,Downtown,3
+2023-07-17 20:23:47.027027,20,Clear,Minor,Suburbs,4
+2023-07-18 05:08:28.108108,3,Snow,Minor,Downtown,3
+2023-07-18 13:53:09.189189,9,Clear,Minor,Downtown,4
+2023-07-18 22:37:50.270270,4,Fog,Moderate,Highway 1,1
+2023-07-19 07:22:31.351351,8,Rain,Minor,Highway 1,2
+2023-07-19 16:07:12.432432,23,Rain,Minor,Industrial Area,1
+2023-07-20 00:51:53.513513,2,Rain,Severe,North Side,2
+2023-07-20 09:36:34.594594,16,Rain,Moderate,Downtown,2
+2023-07-20 18:21:15.675675,2,Rain,Minor,North Side,3
+2023-07-21 03:05:56.756756,15,Clear,Minor,Industrial Area,2
+2023-07-21 11:50:37.837837,3,Clear,Moderate,Downtown,1
+2023-07-21 20:35:18.918918,17,Fog,Minor,Downtown,1
+2023-07-22 05:20:00.000000,16,Rain,Minor,North Side,4
+2023-07-22 14:04:41.081081,6,Rain,Minor,Suburbs,1
+2023-07-22 22:49:22.162162,23,Clear,Severe,Highway 1,4
+2023-07-23 07:34:03.243243,22,Clear,Minor,Suburbs,2
+2023-07-23 16:18:44.324324,4,Clear,Moderate,North Side,1
+2023-07-24 01:03:25.405405,11,Rain,Moderate,Highway 1,2
+2023-07-24 09:48:06.486486,16,Clear,Minor,Suburbs,1
+2023-07-24 18:32:47.567567,22,Clear,Minor,Highway 1,1
+2023-07-25 03:17:28.648648,12,Clear,Minor,Downtown,4
+2023-07-25 12:02:09.729729,22,Clear,Minor,Suburbs,2
+2023-07-25 20:46:50.810810,2,Clear,Minor,Highway 1,1
+2023-07-26 05:31:31.891891,8,Clear,Moderate,Highway 1,3
+2023-07-26 14:16:12.972972,16,Rain,Minor,Highway 1,2
+2023-07-26 23:00:54.054054,16,Clear,Moderate,Suburbs,2
+2023-07-27 07:45:35.135135,19,Clear,Minor,Industrial Area,2
+2023-07-27 16:30:16.216216,15,Clear,Minor,Suburbs,4
+2023-07-28 01:14:57.297297,21,Clear,Minor,North Side,3
+2023-07-28 09:59:38.378378,12,Clear,Minor,Suburbs,2
+2023-07-28 18:44:19.459459,18,Clear,Moderate,Highway 1,1
+2023-07-29 03:29:00.540540,16,Rain,Minor,Downtown,1
+2023-07-29 12:13:41.621621,3,Clear,Minor,Suburbs,4
+2023-07-29 20:58:22.702702,11,Rain,Minor,Suburbs,1
+2023-07-30 05:43:03.783783,8,Fog,Minor,Highway 1,2
+2023-07-30 14:27:44.864864,18,Rain,Minor,Downtown,1
+2023-07-30 23:12:25.945945,11,Clear,Minor,Downtown,2
+2023-07-31 07:57:07.027027,8,Clear,Severe,North Side,1
+2023-07-31 16:41:48.108108,6,Clear,Minor,Suburbs,3
+2023-08-01 01:26:29.189189,13,Clear,Moderate,Downtown,4
+2023-08-01 10:11:10.270270,19,Snow,Minor,Downtown,4
+2023-08-01 18:55:51.351351,18,Clear,Minor,Industrial Area,3
+2023-08-02 03:40:32.432432,14,Clear,Minor,Industrial Area,3
+2023-08-02 12:25:13.513513,15,Rain,Minor,Downtown,4
+2023-08-02 21:09:54.594594,20,Rain,Minor,North Side,3
+2023-08-03 05:54:35.675675,4,Clear,Minor,Downtown,2
+2023-08-03 14:39:16.756756,2,Clear,Minor,Highway 1,1
+2023-08-03 23:23:57.837837,11,Clear,Minor,Suburbs,4
+2023-08-04 08:08:38.918918,19,Clear,Minor,North Side,3
+2023-08-04 16:53:20.000000,20,Clear,Severe,Highway 1,2
+2023-08-05 01:38:01.081081,3,Clear,Minor,North Side,4
+2023-08-05 10:22:42.162162,20,Clear,Minor,Highway 1,3
+2023-08-05 19:07:23.243243,22,Clear,Minor,Suburbs,4
+2023-08-06 03:52:04.324324,15,Clear,Minor,Suburbs,3
+2023-08-06 12:36:45.405405,6,Clear,Minor,Industrial Area,4
+2023-08-06 21:21:26.486486,12,Clear,Minor,Highway 1,2
+2023-08-07 06:06:07.567567,20,Rain,Minor,Industrial Area,2
+2023-08-07 14:50:48.648648,9,Rain,Minor,Highway 1,1
+2023-08-07 23:35:29.729729,6,Clear,Minor,Industrial Area,4
+2023-08-08 08:20:10.810810,13,Clear,Minor,Suburbs,1
+2023-08-08 17:04:51.891891,4,Clear,Minor,North Side,4
+2023-08-09 01:49:32.972972,2,Rain,Minor,Industrial Area,3
+2023-08-09 10:34:14.054054,22,Rain,Minor,Highway 1,3
+2023-08-09 19:18:55.135135,10,Clear,Moderate,Highway 1,1
+2023-08-10 04:03:36.216216,10,Fog,Minor,Suburbs,4
+2023-08-10 12:48:17.297297,17,Clear,Minor,Highway 1,1
+2023-08-10 21:32:58.378378,14,Clear,Minor,Downtown,2
+2023-08-11 06:17:39.459459,11,Rain,Severe,North Side,1
+2023-08-11 15:02:20.540540,8,Fog,Minor,Industrial Area,1
+2023-08-11 23:47:01.621621,9,Rain,Minor,North Side,3
+2023-08-12 08:31:42.702702,11,Rain,Minor,Suburbs,1
+2023-08-12 17:16:23.783783,16,Clear,Minor,Industrial Area,4
+2023-08-13 02:01:04.864864,5,Rain,Minor,Industrial Area,3
+2023-08-13 10:45:45.945945,6,Clear,Minor,Downtown,1
+2023-08-13 19:30:27.027027,13,Fog,Moderate,Suburbs,2
+2023-08-14 04:15:08.108108,12,Clear,Minor,Highway 1,1
+2023-08-14 12:59:49.189189,7,Rain,Moderate,Downtown,1
+2023-08-14 21:44:30.270270,9,Clear,Severe,Downtown,1
+2023-08-15 06:29:11.351351,8,Rain,Minor,North Side,3
+2023-08-15 15:13:52.432432,17,Clear,Minor,North Side,4
+2023-08-15 23:58:33.513513,1,Rain,Minor,North Side,2
+2023-08-16 08:43:14.594594,4,Clear,Minor,Downtown,1
+2023-08-16 17:27:55.675675,4,Clear,Minor,Highway 1,4
+2023-08-17 02:12:36.756756,5,Clear,Severe,Industrial Area,4
+2023-08-17 10:57:17.837837,18,Clear,Moderate,North Side,3
+2023-08-17 19:41:58.918918,7,Fog,Minor,Highway 1,2
+2023-08-18 04:26:40.000000,15,Clear,Minor,Suburbs,3
+2023-08-18 13:11:21.081081,12,Snow,Moderate,North Side,4
+2023-08-18 21:56:02.162162,0,Clear,Severe,Industrial Area,4
+2023-08-19 06:40:43.243243,21,Clear,Moderate,Suburbs,4
+2023-08-19 15:25:24.324324,19,Rain,Minor,Suburbs,3
+2023-08-20 00:10:05.405405,16,Rain,Minor,Industrial Area,2
+2023-08-20 08:54:46.486486,6,Clear,Minor,North Side,1
+2023-08-20 17:39:27.567567,12,Clear,Minor,Downtown,3
+2023-08-21 02:24:08.648648,3,Rain,Minor,Industrial Area,4
+2023-08-21 11:08:49.729729,3,Clear,Minor,Industrial Area,3
+2023-08-21 19:53:30.810810,5,Snow,Minor,Industrial Area,4
+2023-08-22 04:38:11.891891,18,Snow,Minor,Suburbs,1
+2023-08-22 13:22:52.972972,11,Rain,Minor,Highway 1,1
+2023-08-22 22:07:34.054054,21,Clear,Minor,Downtown,2
+2023-08-23 06:52:15.135135,6,Rain,Minor,North Side,4
+2023-08-23 15:36:56.216216,9,Clear,Minor,North Side,2
+2023-08-24 00:21:37.297297,18,Clear,Minor,Highway 1,2
+2023-08-24 09:06:18.378378,6,Clear,Moderate,Industrial Area,1
+2023-08-24 17:50:59.459459,2,Clear,Minor,Downtown,3
+2023-08-25 02:35:40.540540,12,Fog,Minor,North Side,3
+2023-08-25 11:20:21.621621,12,Rain,Minor,North Side,2
+2023-08-25 20:05:02.702702,17,Rain,Severe,Industrial Area,1
+2023-08-26 04:49:43.783783,19,Clear,Minor,Highway 1,4
+2023-08-26 13:34:24.864864,7,Clear,Minor,Downtown,3
+2023-08-26 22:19:05.945945,8,Clear,Minor,Highway 1,2
+2023-08-27 07:03:47.027027,6,Snow,Minor,Highway 1,3
+2023-08-27 15:48:28.108108,0,Clear,Minor,Downtown,3
+2023-08-28 00:33:09.189189,2,Fog,Minor,Downtown,4
+2023-08-28 09:17:50.270270,12,Clear,Severe,North Side,1
+2023-08-28 18:02:31.351351,16,Clear,Minor,North Side,4
+2023-08-29 02:47:12.432432,23,Rain,Moderate,Downtown,1
+2023-08-29 11:31:53.513513,0,Clear,Moderate,Suburbs,3
+2023-08-29 20:16:34.594594,5,Fog,Minor,North Side,2
+2023-08-30 05:01:15.675675,20,Fog,Severe,Suburbs,4
+2023-08-30 13:45:56.756756,5,Clear,Minor,Downtown,1
+2023-08-30 22:30:37.837837,11,Clear,Minor,North Side,3
+2023-08-31 07:15:18.918918,12,Clear,Minor,Highway 1,1
+2023-08-31 16:00:00.000000,12,Fog,Minor,Downtown,1
+2023-09-01 00:44:41.081081,14,Clear,Minor,Industrial Area,1
+2023-09-01 09:29:22.162162,20,Rain,Minor,Suburbs,3
+2023-09-01 18:14:03.243243,15,Rain,Minor,Downtown,2
+2023-09-02 02:58:44.324324,21,Rain,Minor,Downtown,2
+2023-09-02 11:43:25.405405,20,Clear,Minor,North Side,2
+2023-09-02 20:28:06.486486,10,Rain,Minor,North Side,1
+2023-09-03 05:12:47.567567,4,Fog,Minor,North Side,3
+2023-09-03 13:57:28.648648,3,Clear,Minor,Industrial Area,1
+2023-09-03 22:42:09.729729,2,Clear,Moderate,North Side,2
+2023-09-04 07:26:50.810810,18,Snow,Minor,Downtown,2
+2023-09-04 16:11:31.891891,19,Clear,Moderate,North Side,3
+2023-09-05 00:56:12.972972,17,Fog,Minor,Highway 1,1
+2023-09-05 09:40:54.054054,14,Clear,Minor,North Side,4
+2023-09-05 18:25:35.135135,8,Clear,Minor,Industrial Area,4
+2023-09-06 03:10:16.216216,16,Fog,Minor,Highway 1,2
+2023-09-06 11:54:57.297297,13,Clear,Minor,Downtown,3
+2023-09-06 20:39:38.378378,14,Clear,Moderate,Downtown,1
+2023-09-07 05:24:19.459459,0,Clear,Minor,Suburbs,1
+2023-09-07 14:09:00.540540,20,Clear,Moderate,Highway 1,2
+2023-09-07 22:53:41.621621,21,Clear,Moderate,Suburbs,2
+2023-09-08 07:38:22.702702,21,Clear,Moderate,Highway 1,1
+2023-09-08 16:23:03.783783,2,Snow,Severe,Highway 1,1
+2023-09-09 01:07:44.864864,15,Clear,Minor,Industrial Area,2
+2023-09-09 09:52:25.945945,22,Rain,Minor,Suburbs,1
+2023-09-09 18:37:07.027027,10,Clear,Minor,Industrial Area,4
+2023-09-10 03:21:48.108108,11,Rain,Minor,Highway 1,2
+2023-09-10 12:06:29.189189,9,Clear,Minor,Downtown,1
+2023-09-10 20:51:10.270270,15,Snow,Moderate,Highway 1,2
+2023-09-11 05:35:51.351351,7,Clear,Minor,Industrial Area,3
+2023-09-11 14:20:32.432432,5,Clear,Minor,Suburbs,2
+2023-09-11 23:05:13.513513,11,Clear,Minor,Suburbs,2
+2023-09-12 07:49:54.594594,23,Clear,Minor,Industrial Area,3
+2023-09-12 16:34:35.675675,20,Clear,Minor,Suburbs,4
+2023-09-13 01:19:16.756756,7,Clear,Moderate,North Side,1
+2023-09-13 10:03:57.837837,3,Rain,Minor,Downtown,3
+2023-09-13 18:48:38.918918,7,Clear,Minor,Downtown,2
+2023-09-14 03:33:20.000000,17,Clear,Minor,Downtown,1
+2023-09-14 12:18:01.081081,4,Rain,Minor,Suburbs,3
+2023-09-14 21:02:42.162162,8,Rain,Minor,Suburbs,1
+2023-09-15 05:47:23.243243,3,Clear,Minor,Highway 1,1
+2023-09-15 14:32:04.324324,21,Clear,Minor,Highway 1,3
+2023-09-15 23:16:45.405405,16,Clear,Minor,Downtown,1
+2023-09-16 08:01:26.486486,8,Rain,Minor,North Side,4
+2023-09-16 16:46:07.567567,0,Rain,Minor,Highway 1,3
+2023-09-17 01:30:48.648648,20,Clear,Minor,Highway 1,4
+2023-09-17 10:15:29.729729,19,Rain,Minor,Suburbs,2
+2023-09-17 19:00:10.810810,12,Rain,Minor,North Side,1
+2023-09-18 03:44:51.891891,15,Clear,Severe,Downtown,2
+2023-09-18 12:29:32.972972,12,Fog,Minor,Highway 1,2
+2023-09-18 21:14:14.054054,13,Clear,Minor,North Side,1
+2023-09-19 05:58:55.135135,2,Clear,Minor,North Side,3
+2023-09-19 14:43:36.216216,5,Clear,Minor,Downtown,1
+2023-09-19 23:28:17.297297,17,Clear,Minor,North Side,2
+2023-09-20 08:12:58.378378,18,Clear,Minor,North Side,2
+2023-09-20 16:57:39.459459,4,Fog,Severe,North Side,3
+2023-09-21 01:42:20.540540,14,Clear,Minor,Highway 1,1
+2023-09-21 10:27:01.621621,1,Clear,Minor,Downtown,2
+2023-09-21 19:11:42.702702,9,Clear,Minor,North Side,4
+2023-09-22 03:56:23.783783,23,Fog,Minor,North Side,2
+2023-09-22 12:41:04.864864,17,Clear,Minor,Highway 1,2
+2023-09-22 21:25:45.945945,12,Clear,Minor,Downtown,3
+2023-09-23 06:10:27.027027,4,Clear,Moderate,Suburbs,4
+2023-09-23 14:55:08.108108,22,Clear,Minor,Highway 1,2
+2023-09-23 23:39:49.189189,23,Snow,Minor,Downtown,2
+2023-09-24 08:24:30.270270,0,Snow,Severe,North Side,4
+2023-09-24 17:09:11.351351,21,Clear,Minor,Downtown,1
+2023-09-25 01:53:52.432432,0,Snow,Severe,Downtown,1
+2023-09-25 10:38:33.513513,17,Rain,Minor,Downtown,2
+2023-09-25 19:23:14.594594,14,Fog,Moderate,Suburbs,2
+2023-09-26 04:07:55.675675,16,Clear,Minor,Downtown,1
+2023-09-26 12:52:36.756756,10,Clear,Moderate,Suburbs,3
+2023-09-26 21:37:17.837837,20,Clear,Severe,North Side,4
+2023-09-27 06:21:58.918918,21,Rain,Minor,Suburbs,4
+2023-09-27 15:06:40.000000,16,Clear,Severe,North Side,3
+2023-09-27 23:51:21.081081,12,Clear,Minor,North Side,3
+2023-09-28 08:36:02.162162,0,Clear,Minor,Suburbs,3
+2023-09-28 17:20:43.243243,1,Rain,Minor,Highway 1,3
+2023-09-29 02:05:24.324324,8,Clear,Minor,Industrial Area,3
+2023-09-29 10:50:05.405405,2,Rain,Minor,Downtown,3
+2023-09-29 19:34:46.486486,0,Snow,Minor,Industrial Area,4
+2023-09-30 04:19:27.567567,20,Clear,Minor,Downtown,3
+2023-09-30 13:04:08.648648,15,Rain,Moderate,Downtown,1
+2023-09-30 21:48:49.729729,22,Clear,Moderate,North Side,3
+2023-10-01 06:33:30.810810,5,Fog,Minor,Downtown,3
+2023-10-01 15:18:11.891891,16,Clear,Minor,Downtown,4
+2023-10-02 00:02:52.972972,4,Rain,Minor,Suburbs,4
+2023-10-02 08:47:34.054054,4,Rain,Minor,Industrial Area,3
+2023-10-02 17:32:15.135135,5,Fog,Minor,Suburbs,4
+2023-10-03 02:16:56.216216,2,Rain,Minor,Downtown,2
+2023-10-03 11:01:37.297297,20,Clear,Minor,North Side,4
+2023-10-03 19:46:18.378378,22,Rain,Severe,Suburbs,4
+2023-10-04 04:30:59.459459,4,Fog,Minor,Suburbs,4
+2023-10-04 13:15:40.540540,20,Clear,Minor,Highway 1,4
+2023-10-04 22:00:21.621621,4,Clear,Minor,Downtown,1
+2023-10-05 06:45:02.702702,9,Fog,Minor,North Side,1
+2023-10-05 15:29:43.783783,9,Rain,Minor,Suburbs,1
+2023-10-06 00:14:24.864864,18,Rain,Minor,Suburbs,3
+2023-10-06 08:59:05.945945,16,Clear,Minor,North Side,3
+2023-10-06 17:43:47.027027,20,Rain,Minor,Downtown,2
+2023-10-07 02:28:28.108108,13,Clear,Severe,Highway 1,1
+2023-10-07 11:13:09.189189,8,Rain,Moderate,Suburbs,3
+2023-10-07 19:57:50.270270,13,Clear,Minor,Highway 1,4
+2023-10-08 04:42:31.351351,0,Rain,Minor,Industrial Area,4
+2023-10-08 13:27:12.432432,18,Snow,Minor,Downtown,1
+2023-10-08 22:11:53.513513,12,Clear,Minor,Industrial Area,2
+2023-10-09 06:56:34.594594,12,Snow,Minor,Industrial Area,2
+2023-10-09 15:41:15.675675,3,Clear,Minor,Industrial Area,4
+2023-10-10 00:25:56.756756,0,Fog,Minor,Downtown,2
+2023-10-10 09:10:37.837837,16,Rain,Minor,Downtown,1
+2023-10-10 17:55:18.918918,7,Clear,Minor,North Side,4
+2023-10-11 02:40:00.000000,1,Rain,Severe,Highway 1,3
+2023-10-11 11:24:41.081081,7,Fog,Severe,Highway 1,3
+2023-10-11 20:09:22.162162,6,Clear,Moderate,North Side,2
+2023-10-12 04:54:03.243243,1,Clear,Minor,North Side,4
+2023-10-12 13:38:44.324324,21,Rain,Moderate,Industrial Area,4
+2023-10-12 22:23:25.405405,21,Rain,Minor,North Side,3
+2023-10-13 07:08:06.486486,2,Rain,Moderate,Suburbs,4
+2023-10-13 15:52:47.567567,17,Rain,Minor,Highway 1,4
+2023-10-14 00:37:28.648648,11,Clear,Moderate,North Side,4
+2023-10-14 09:22:09.729729,0,Rain,Minor,Suburbs,2
+2023-10-14 18:06:50.810810,21,Clear,Moderate,Suburbs,4
+2023-10-15 02:51:31.891891,11,Clear,Severe,Suburbs,1
+2023-10-15 11:36:12.972972,4,Clear,Minor,Suburbs,2
+2023-10-15 20:20:54.054054,16,Clear,Minor,Industrial Area,4
+2023-10-16 05:05:35.135135,15,Clear,Severe,Suburbs,4
+2023-10-16 13:50:16.216216,14,Clear,Minor,Industrial Area,1
+2023-10-16 22:34:57.297297,22,Rain,Moderate,Industrial Area,2
+2023-10-17 07:19:38.378378,14,Clear,Minor,Suburbs,3
+2023-10-17 16:04:19.459459,4,Clear,Minor,Highway 1,3
+2023-10-18 00:49:00.540540,20,Clear,Minor,Suburbs,2
+2023-10-18 09:33:41.621621,13,Clear,Minor,Suburbs,4
+2023-10-18 18:18:22.702702,1,Clear,Moderate,Suburbs,4
+2023-10-19 03:03:03.783783,10,Clear,Minor,Highway 1,3
+2023-10-19 11:47:44.864864,18,Rain,Minor,Downtown,3
+2023-10-19 20:32:25.945945,6,Rain,Minor,Downtown,3
+2023-10-20 05:17:07.027027,5,Rain,Minor,Industrial Area,1
+2023-10-20 14:01:48.108108,1,Clear,Moderate,Industrial Area,3
+2023-10-20 22:46:29.189189,5,Clear,Severe,Highway 1,1
+2023-10-21 07:31:10.270270,17,Fog,Minor,North Side,2
+2023-10-21 16:15:51.351351,1,Clear,Moderate,Downtown,4
+2023-10-22 01:00:32.432432,17,Clear,Moderate,Industrial Area,3
+2023-10-22 09:45:13.513513,14,Clear,Minor,Downtown,4
+2023-10-22 18:29:54.594594,18,Clear,Severe,Highway 1,4
+2023-10-23 03:14:35.675675,1,Clear,Minor,Highway 1,3
+2023-10-23 11:59:16.756756,19,Clear,Minor,North Side,3
+2023-10-23 20:43:57.837837,5,Clear,Moderate,North Side,2
+2023-10-24 05:28:38.918918,0,Clear,Minor,Highway 1,1
+2023-10-24 14:13:20.000000,23,Rain,Moderate,Industrial Area,1
+2023-10-24 22:58:01.081081,14,Rain,Moderate,Downtown,4
+2023-10-25 07:42:42.162162,22,Rain,Minor,Suburbs,3
+2023-10-25 16:27:23.243243,9,Rain,Moderate,North Side,2
+2023-10-26 01:12:04.324324,18,Snow,Minor,Suburbs,2
+2023-10-26 09:56:45.405405,16,Clear,Minor,Industrial Area,2
+2023-10-26 18:41:26.486486,4,Clear,Minor,North Side,2
+2023-10-27 03:26:07.567567,3,Clear,Severe,Suburbs,2
+2023-10-27 12:10:48.648648,9,Rain,Minor,Industrial Area,1
+2023-10-27 20:55:29.729729,23,Fog,Minor,Downtown,1
+2023-10-28 05:40:10.810810,16,Clear,Minor,Industrial Area,1
+2023-10-28 14:24:51.891891,9,Fog,Moderate,North Side,3
+2023-10-28 23:09:32.972972,16,Clear,Minor,Highway 1,4
+2023-10-29 07:54:14.054054,19,Fog,Minor,Downtown,2
+2023-10-29 16:38:55.135135,23,Clear,Minor,Suburbs,3
+2023-10-30 01:23:36.216216,4,Clear,Minor,North Side,2
+2023-10-30 10:08:17.297297,1,Clear,Moderate,Highway 1,1
+2023-10-30 18:52:58.378378,5,Clear,Minor,Industrial Area,3
+2023-10-31 03:37:39.459459,20,Clear,Minor,Highway 1,1
+2023-10-31 12:22:20.540540,1,Clear,Severe,North Side,2
+2023-10-31 21:07:01.621621,12,Rain,Minor,North Side,2
+2023-11-01 05:51:42.702702,10,Clear,Severe,Highway 1,4
+2023-11-01 14:36:23.783783,10,Clear,Minor,Industrial Area,2
+2023-11-01 23:21:04.864864,15,Rain,Moderate,Highway 1,1
+2023-11-02 08:05:45.945945,10,Rain,Minor,North Side,2
+2023-11-02 16:50:27.027027,18,Clear,Minor,North Side,4
+2023-11-03 01:35:08.108108,14,Clear,Moderate,Suburbs,4
+2023-11-03 10:19:49.189189,22,Clear,Moderate,Suburbs,1
+2023-11-03 19:04:30.270270,22,Clear,Moderate,Downtown,3
+2023-11-04 03:49:11.351351,15,Rain,Minor,North Side,2
+2023-11-04 12:33:52.432432,10,Clear,Moderate,Suburbs,4
+2023-11-04 21:18:33.513513,21,Clear,Moderate,Highway 1,2
+2023-11-05 06:03:14.594594,15,Rain,Minor,Industrial Area,2
+2023-11-05 14:47:55.675675,7,Clear,Moderate,Highway 1,3
+2023-11-05 23:32:36.756756,3,Clear,Moderate,Industrial Area,4
+2023-11-06 08:17:17.837837,7,Clear,Minor,Suburbs,2
+2023-11-06 17:01:58.918918,3,Snow,Minor,Downtown,4
+2023-11-07 01:46:40.000000,23,Clear,Minor,Highway 1,1
+2023-11-07 10:31:21.081081,2,Rain,Minor,Highway 1,1
+2023-11-07 19:16:02.162162,2,Clear,Minor,Highway 1,2
+2023-11-08 04:00:43.243243,17,Clear,Minor,Industrial Area,4
+2023-11-08 12:45:24.324324,18,Rain,Minor,Suburbs,2
+2023-11-08 21:30:05.405405,18,Snow,Minor,Highway 1,4
+2023-11-09 06:14:46.486486,20,Rain,Minor,Highway 1,4
+2023-11-09 14:59:27.567567,4,Rain,Moderate,Downtown,3
+2023-11-09 23:44:08.648648,17,Fog,Severe,Downtown,3
+2023-11-10 08:28:49.729729,9,Clear,Minor,Suburbs,3
+2023-11-10 17:13:30.810810,21,Clear,Severe,Suburbs,2
+2023-11-11 01:58:11.891891,20,Rain,Minor,North Side,3
+2023-11-11 10:42:52.972972,5,Clear,Minor,Downtown,3
+2023-11-11 19:27:34.054054,0,Rain,Minor,North Side,1
+2023-11-12 04:12:15.135135,4,Fog,Minor,Industrial Area,4
+2023-11-12 12:56:56.216216,8,Clear,Moderate,North Side,4
+2023-11-12 21:41:37.297297,11,Clear,Moderate,Highway 1,3
+2023-11-13 06:26:18.378378,13,Rain,Minor,North Side,4
+2023-11-13 15:10:59.459459,1,Clear,Minor,Suburbs,1
+2023-11-13 23:55:40.540540,16,Rain,Minor,Industrial Area,1
+2023-11-14 08:40:21.621621,13,Clear,Minor,Highway 1,3
+2023-11-14 17:25:02.702702,12,Rain,Minor,North Side,1
+2023-11-15 02:09:43.783783,8,Clear,Minor,Industrial Area,4
+2023-11-15 10:54:24.864864,14,Rain,Moderate,Industrial Area,2
+2023-11-15 19:39:05.945945,21,Clear,Severe,Highway 1,4
+2023-11-16 04:23:47.027027,14,Clear,Minor,North Side,2
+2023-11-16 13:08:28.108108,23,Clear,Severe,Industrial Area,3
+2023-11-16 21:53:09.189189,10,Rain,Minor,Industrial Area,2
+2023-11-17 06:37:50.270270,15,Fog,Minor,Downtown,1
+2023-11-17 15:22:31.351351,16,Clear,Minor,Industrial Area,4
+2023-11-18 00:07:12.432432,3,Clear,Minor,Downtown,2
+2023-11-18 08:51:53.513513,0,Clear,Severe,North Side,4
+2023-11-18 17:36:34.594594,7,Rain,Minor,North Side,3
+2023-11-19 02:21:15.675675,16,Rain,Minor,North Side,3
+2023-11-19 11:05:56.756756,2,Clear,Minor,Suburbs,1
+2023-11-19 19:50:37.837837,19,Clear,Minor,North Side,3
+2023-11-20 04:35:18.918918,14,Clear,Moderate,Industrial Area,2
+2023-11-20 13:20:00.000000,14,Clear,Minor,Highway 1,3
+2023-11-20 22:04:41.081081,23,Clear,Minor,Downtown,1
+2023-11-21 06:49:22.162162,21,Snow,Minor,Suburbs,4
+2023-11-21 15:34:03.243243,13,Clear,Minor,North Side,4
+2023-11-22 00:18:44.324324,22,Rain,Minor,North Side,3
+2023-11-22 09:03:25.405405,13,Clear,Minor,Highway 1,2
+2023-11-22 17:48:06.486486,23,Clear,Minor,Highway 1,1
+2023-11-23 02:32:47.567567,1,Rain,Moderate,Suburbs,2
+2023-11-23 11:17:28.648648,12,Rain,Moderate,Downtown,1
+2023-11-23 20:02:09.729729,13,Snow,Moderate,North Side,3
+2023-11-24 04:46:50.810810,23,Clear,Minor,Suburbs,1
+2023-11-24 13:31:31.891891,18,Clear,Minor,Industrial Area,1
+2023-11-24 22:16:12.972972,6,Rain,Minor,Industrial Area,3
+2023-11-25 07:00:54.054054,2,Clear,Moderate,Suburbs,2
+2023-11-25 15:45:35.135135,14,Clear,Minor,North Side,3
+2023-11-26 00:30:16.216216,22,Clear,Minor,Suburbs,1
+2023-11-26 09:14:57.297297,13,Clear,Minor,North Side,3
+2023-11-26 17:59:38.378378,10,Fog,Minor,Highway 1,1
+2023-11-27 02:44:19.459459,14,Clear,Minor,Suburbs,3
+2023-11-27 11:29:00.540540,12,Clear,Minor,North Side,4
+2023-11-27 20:13:41.621621,17,Clear,Moderate,Suburbs,4
+2023-11-28 04:58:22.702702,5,Clear,Minor,Suburbs,3
+2023-11-28 13:43:03.783783,2,Clear,Minor,North Side,2
+2023-11-28 22:27:44.864864,18,Clear,Minor,North Side,1
+2023-11-29 07:12:25.945945,14,Clear,Minor,Downtown,4
+2023-11-29 15:57:07.027027,22,Rain,Minor,Suburbs,2
+2023-11-30 00:41:48.108108,4,Clear,Moderate,Industrial Area,1
+2023-11-30 09:26:29.189189,9,Clear,Minor,Suburbs,4
+2023-11-30 18:11:10.270270,6,Fog,Moderate,Suburbs,4
+2023-12-01 02:55:51.351351,16,Rain,Minor,North Side,3
+2023-12-01 11:40:32.432432,6,Clear,Minor,Suburbs,1
+2023-12-01 20:25:13.513513,21,Clear,Moderate,Suburbs,2
+2023-12-02 05:09:54.594594,11,Clear,Minor,Industrial Area,2
+2023-12-02 13:54:35.675675,16,Rain,Minor,North Side,2
+2023-12-02 22:39:16.756756,12,Snow,Minor,Suburbs,1
+2023-12-03 07:23:57.837837,19,Rain,Minor,Highway 1,2
+2023-12-03 16:08:38.918918,3,Clear,Moderate,Downtown,2
+2023-12-04 00:53:20.000000,9,Rain,Minor,Industrial Area,2
+2023-12-04 09:38:01.081081,2,Clear,Moderate,Suburbs,3
+2023-12-04 18:22:42.162162,8,Clear,Moderate,Highway 1,3
+2023-12-05 03:07:23.243243,12,Clear,Minor,Suburbs,1
+2023-12-05 11:52:04.324324,17,Snow,Severe,Suburbs,1
+2023-12-05 20:36:45.405405,14,Clear,Minor,North Side,2
+2023-12-06 05:21:26.486486,3,Rain,Severe,North Side,3
+2023-12-06 14:06:07.567567,14,Clear,Minor,North Side,4
+2023-12-06 22:50:48.648648,21,Clear,Minor,Highway 1,4
+2023-12-07 07:35:29.729729,1,Clear,Minor,Suburbs,2
+2023-12-07 16:20:10.810810,14,Clear,Minor,Downtown,2
+2023-12-08 01:04:51.891891,7,Rain,Minor,Industrial Area,3
+2023-12-08 09:49:32.972972,7,Clear,Moderate,North Side,3
+2023-12-08 18:34:14.054054,16,Rain,Minor,North Side,3
+2023-12-09 03:18:55.135135,11,Rain,Minor,Suburbs,1
+2023-12-09 12:03:36.216216,18,Fog,Moderate,Suburbs,1
+2023-12-09 20:48:17.297297,9,Clear,Minor,Highway 1,2
+2023-12-10 05:32:58.378378,8,Clear,Severe,Highway 1,1
+2023-12-10 14:17:39.459459,4,Clear,Moderate,North Side,3
+2023-12-10 23:02:20.540540,5,Snow,Severe,Suburbs,3
+2023-12-11 07:47:01.621621,19,Fog,Moderate,Downtown,1
+2023-12-11 16:31:42.702702,1,Clear,Minor,Industrial Area,4
+2023-12-12 01:16:23.783783,23,Rain,Minor,Suburbs,2
+2023-12-12 10:01:04.864864,12,Clear,Moderate,Suburbs,4
+2023-12-12 18:45:45.945945,5,Rain,Minor,Highway 1,2
+2023-12-13 03:30:27.027027,4,Clear,Minor,Industrial Area,4
+2023-12-13 12:15:08.108108,0,Rain,Minor,North Side,1
+2023-12-13 20:59:49.189189,20,Clear,Severe,Suburbs,2
+2023-12-14 05:44:30.270270,21,Rain,Minor,North Side,2
+2023-12-14 14:29:11.351351,20,Rain,Minor,Suburbs,2
+2023-12-14 23:13:52.432432,5,Rain,Minor,North Side,3
+2023-12-15 07:58:33.513513,5,Clear,Minor,Industrial Area,3
+2023-12-15 16:43:14.594594,22,Clear,Minor,Highway 1,4
+2023-12-16 01:27:55.675675,15,Clear,Minor,Industrial Area,1
+2023-12-16 10:12:36.756756,3,Clear,Minor,Downtown,3
+2023-12-16 18:57:17.837837,10,Clear,Moderate,Highway 1,2
+2023-12-17 03:41:58.918918,23,Fog,Minor,Industrial Area,3
+2023-12-17 12:26:40.000000,22,Clear,Moderate,Downtown,1
+2023-12-17 21:11:21.081081,8,Clear,Moderate,Suburbs,3
+2023-12-18 05:56:02.162162,22,Clear,Minor,Suburbs,2
+2023-12-18 14:40:43.243243,2,Clear,Minor,North Side,4
+2023-12-18 23:25:24.324324,18,Rain,Minor,Highway 1,2
+2023-12-19 08:10:05.405405,7,Clear,Moderate,Suburbs,1
+2023-12-19 16:54:46.486486,4,Fog,Minor,Highway 1,4
+2023-12-20 01:39:27.567567,3,Clear,Minor,Suburbs,3
+2023-12-20 10:24:08.648648,23,Snow,Minor,North Side,3
+2023-12-20 19:08:49.729729,5,Fog,Minor,Industrial Area,3
+2023-12-21 03:53:30.810810,1,Clear,Minor,North Side,4
+2023-12-21 12:38:11.891891,19,Fog,Minor,Downtown,2
+2023-12-21 21:22:52.972972,10,Clear,Moderate,Suburbs,4
+2023-12-22 06:07:34.054054,3,Rain,Minor,Downtown,4
+2023-12-22 14:52:15.135135,14,Clear,Minor,Downtown,1
+2023-12-22 23:36:56.216216,5,Fog,Minor,Highway 1,4
+2023-12-23 08:21:37.297297,21,Fog,Moderate,Suburbs,3
+2023-12-23 17:06:18.378378,16,Rain,Minor,Downtown,2
+2023-12-24 01:50:59.459459,23,Rain,Moderate,Industrial Area,2
+2023-12-24 10:35:40.540540,5,Clear,Minor,Downtown,2
+2023-12-24 19:20:21.621621,18,Clear,Minor,Industrial Area,3
+2023-12-25 04:05:02.702702,1,Clear,Minor,Highway 1,3
+2023-12-25 12:49:43.783783,14,Clear,Minor,Downtown,3
+2023-12-25 21:34:24.864864,10,Rain,Minor,North Side,3
+2023-12-26 06:19:05.945945,7,Clear,Minor,Highway 1,3
+2023-12-26 15:03:47.027027,18,Snow,Moderate,Industrial Area,4
+2023-12-26 23:48:28.108108,12,Rain,Minor,Highway 1,3
+2023-12-27 08:33:09.189189,11,Rain,Minor,Downtown,3
+2023-12-27 17:17:50.270270,4,Clear,Minor,Suburbs,3
+2023-12-28 02:02:31.351351,5,Fog,Minor,Suburbs,3
+2023-12-28 10:47:12.432432,21,Fog,Minor,Industrial Area,2
+2023-12-28 19:31:53.513513,3,Clear,Minor,Industrial Area,3
+2023-12-29 04:16:34.594594,18,Rain,Minor,Suburbs,4
+2023-12-29 13:01:15.675675,19,Rain,Minor,Industrial Area,4
+2023-12-29 21:45:56.756756,0,Clear,Minor,Highway 1,4
+2023-12-30 06:30:37.837837,19,Clear,Minor,North Side,1
+2023-12-30 15:15:18.918918,16,Clear,Minor,North Side,2
+2023-12-31 00:00:00.000000,11,Clear,Minor,Highway 1,3
